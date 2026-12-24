@@ -8,8 +8,8 @@ Not affiliated with Zeblaze.
 ## Features / المزايا
 - Windows notifications on the watch (Arabic works) / إشعارات الحاسوب على الساعة
 - Camera button: next slide or play/pause / زر التصوير يقلب الشرائح أو يشغّل الوسائط
-- Music buttons (not tested yet) / أزرار الموسيقى (لم تُجرَّب بعد)
-- Start with Windows / التشغيل التلقائي
+- The music buttons work. / أزرار الموسيقى تعمل
+- Start with Windows / التشغيل التلقائي مع النضام
 
 ## Install / التثبيت
     pip install -r requirements.txt
