@@ -9,7 +9,7 @@ Not affiliated with Zeblaze.
 - Windows notifications on the watch (Arabic works) / إشعارات الحاسوب على الساعة
 - Camera button: next slide or play/pause / زر التصوير يقلب الشرائح أو يشغّل الوسائط
 - The music buttons work. / أزرار الموسيقى تعمل
-- Start with Windows / التشغيل التلقائي مع النضام
+- Start with Windows / التشغيل التلقائي مع النظام
 
 ## Install / التثبيت
     pip install -r requirements.txt
